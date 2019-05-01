@@ -11,9 +11,9 @@ A script language which compiles to an Alteryx workflow
 ```
 Input('text.csv')
    .Sample(First:10)
-   .Summarise(Total=Sum(A))
-   .Formula(D=Total*2)
-   .Output(‘blah.csv’)
+   .Summarise(Total:Sum(A))
+   .Formula(D:Total*2)
+   .Output('blah.csv')
 ```
 
 Tokenise to:
