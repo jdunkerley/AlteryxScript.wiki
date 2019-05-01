@@ -18,6 +18,13 @@ Input('text.csv')
    .Output('blah.csv')
 ```
 
+### Defining Columns
+```
+.Formula(Double:Total*2)
+```
+
+
+
 ### Assign variables to nodes
 ```
 A = Input('text.csv').Sample(First, 10)
