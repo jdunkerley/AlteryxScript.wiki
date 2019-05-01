@@ -7,6 +7,7 @@ A script language which compiles to an Alteryx workflow
 - Strings in either `'` or `"`
 - Variable names must start with 
 - Whitespace ignored
+- Support the Alteryx style [] field names
 
 ### Pipe syntax:
 ```
@@ -20,7 +21,8 @@ Input('text.csv')
 ### Assign variables to nodes
 ```
 A = Input('text.csv').Sample(First, 10)
-A.Summarise(Total:Sum(A), GroupBy=B)
+
+A.Summarise(Total:Sum([]), GroupBy=[])
    .Formula(D=Total*2)
    .Join(A, B)
    .Output(‘blah.csv’)
