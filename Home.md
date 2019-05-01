@@ -22,10 +22,10 @@ Input('text.csv')
 ```
 A = Input('text.csv').Sample(First, 10)
 
-A.Summarise(Total:Sum([]), GroupBy=[])
-   .Formula(D=Total*2)
-   .Join(A, B)
-   .Output(‘blah.csv’)
+A.Summarise(Total:Sum(Price), GroupBy:ProductID, GroupdBy:StoreID)
+   .Formula(Double:Total*2)
+   .Join(A, )
+   .Output('blah.csv')
 ```
 
 Currying
