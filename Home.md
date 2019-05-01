@@ -9,6 +9,16 @@ A scriptting language which compiles to an Alteryx workflow
 - Whitespace ignored
 - Support the Alteryx style `[Blah One]` names for variables / columns
 
+### Simpler syntax:
+```
+A = Input('text.csv')
+Sample(A, First:10)
+   .Summarise(Total:Sum(A))
+   .Formula(D:Total*2)
+   .Output('blah.csv')
+
+```
+
 ### Pipe syntax:
 ```
 Input('text.csv')
@@ -17,6 +27,8 @@ Input('text.csv')
    .Formula(D:Total*2)
    .Output('blah.csv')
 ```
+
+- Pipe into first argument into function
 
 ### Defining Columns
 ```
