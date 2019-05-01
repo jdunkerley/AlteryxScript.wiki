@@ -6,6 +6,7 @@ A script language which compiles to an Alteryx workflow
 
 - Strings in either `'` or `"`
 - Variable names must start with 
+- Whitespace ignored
 
 ### Pipe syntax:
 ```
@@ -15,6 +16,35 @@ Input('text.csv')
    .Formula(D:Total*2)
    .Output('blah.csv')
 ```
+
+### Assign variables to nodes
+```
+A = Input('text.csv').Sample(First, 10)
+A.Summarise(Total:Sum(A), GroupBy=B)
+   .Formula(D=Total*2)
+   .Join(A, B)
+   .Output(‘blah.csv’)
+```
+
+Currying
+AddTotal= N => N.Formula(D=Total)
+
+A = Input(‘text.csv’)
+   .Sample(First, 10)
+
+A.Summarise(Total=Sum(A), GroupBy=B)
+   .AddTotal()
+   .Join(A, B)
+   .Output(‘blah.csv’)
+
+Function compartmentailization
+A = Input (‘text.csv’)
+B = Formula(1+2)
+C = Input (‘file2.xlsx|||Sheet1’)
+D = Output (xlsx,filename)
+
+CreateFlow([[A.B.D][C.B.D]])
+
 
 Tokenise to:
 - `Input` - identifier
