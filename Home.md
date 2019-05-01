@@ -1,13 +1,13 @@
 ## AlteryxScript
 
-A script language which compiles to an Alteryx workflow
+A scriptting language which compiles to an Alteryx workflow
 
 ## Syntax Ideas
 
 - Strings in either `'` or `"`
 - Variable names must start with 
 - Whitespace ignored
-- Support the Alteryx style [] field names
+- Support the Alteryx style `[Blah One]` names for variables / columns
 
 ### Pipe syntax:
 ```
@@ -23,7 +23,7 @@ Input('text.csv')
 .Formula(Double:Total*2)
 ```
 
-
+- Left of a `:` defines fields name
 
 ### Assign variables to nodes
 ```
