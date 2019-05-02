@@ -13,29 +13,24 @@ A scriptting language which compiles to an Alteryx workflow
 ```
 A = Input('text.csv')
 Sample(A, First:10)
-   .Summarise(Total:Sum(A))
-   .Formula(D:Total*2)
-   .Output('blah.csv')
-
 ```
 
 ### Pipe syntax:
 ```
 Input('text.csv')
    .Sample(First:10)
-   .Summarise(Total:Sum(A))
-   .Formula(D:Total*2)
-   .Output('blah.csv')
 ```
 
-- Pipe into first argument into function
+- Pipes into first argument into function
 
 ### Defining Columns
 ```
-.Formula(Double:Total*2)
+.Formula(Double:'Total*2')
 ```
 
 - Left of a `:` defines fields name
+- Expression needs to be a string / number
+- Allow use of a variable as an expression
 
 ### Assign variables to nodes
 ```
