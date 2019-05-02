@@ -6,7 +6,8 @@ A scriptting language which compiles to an Alteryx workflow
 
 - Strings in either `'` or `"`
 - Variable names must start with 
-- Whitespace ignored
+- Whitespace ignored except for new lines which mark possible end of statement
+  - will continue statement if line ends with or starts with an operations, assignment or dot
 - Support the Alteryx style `[Blah One]` names for variables / columns
 
 ### Simpler syntax:
