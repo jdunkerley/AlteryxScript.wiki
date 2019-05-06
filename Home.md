@@ -10,11 +10,13 @@ A scriptting language which compiles to an Alteryx workflow
   - will continue statement if line ends with or starts with an operations, assignment or dot
 - Support the Alteryx style `[Blah One]` names for variables / columns
 
-### Simpler syntax:
+### Simple syntax:
 ```
 A = Input('text.csv')
 Sample(A, First:10)
 ```
+
+- Named arguments: `First:` 
 
 ### Pipe syntax:
 ```
