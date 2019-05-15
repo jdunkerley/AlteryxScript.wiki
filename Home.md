@@ -39,14 +39,17 @@ Input('text.csv')
 ```
 A = Input('text.csv').Sample(First, 10)
 
-A.Summarise(Total:Sum(Price), GroupBy:ProductID, GroupdBy:StoreID)
-   .Formula(Double:Total*2)
+A.Summarise(Total:'Sum(Price)', GroupBy:ProductID, GroupdBy:StoreID)
+   .Formula(Double:'Total*2')
    .Join(A, )
    .Output('blah.csv')
 ```
 
-Currying
-AddTotal= N => N.Formula(D=Total)
+## Currying (idea)
+
+```
+AddTotal= N => N.Formula(Total:)
+```
 
 A = Input(‘text.csv’)
    .Sample(First, 10)
