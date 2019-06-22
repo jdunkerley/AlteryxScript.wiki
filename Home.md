@@ -1,14 +1,13 @@
 ## AlteryxScript
 
-A scriptting language which compiles to an Alteryx workflow
+A scripting language which compiles to an Alteryx workflow
 
 ## Syntax Ideas
 
-- Strings in either `'` or `"`
-- Variable names must start with 
-- Whitespace ignored except for new lines which mark possible end of statement
-  - will continue statement if line ends with or starts with an operations, assignment or dot
-- Support the Alteryx style `[Blah One]` names for variables / columns
+- Strings in either `'` or `"` - no support for escape characters but can contain newlines in the string
+- Whitespace ignored except for new lines which mark a possible end of statement
+  - will continue statement if the surrounding lines ends with or starts with an operations, assignment or dot
+- Support the Alteryx style `[Blah One]` names for variable or column names
 
 ### Simple syntax:
 ```
@@ -66,7 +65,6 @@ C = Input (‘file2.xlsx|||Sheet1’)
 D = Output (xlsx,filename)
 
 CreateFlow([[A.B.D][C.B.D]])
-
 
 Tokenise to:
 - `Input` - identifier
