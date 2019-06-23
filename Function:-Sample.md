@@ -6,4 +6,4 @@ Optional named arguments:
 
 - Skip: number of rows to skip
 - First: keep the first specified number of rows
-- Last: keep the last specified number of rowss
+- Last: keep the last specified number of rows
