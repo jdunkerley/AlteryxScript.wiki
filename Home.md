@@ -1,5 +1,7 @@
 ## AlteryxScript
 
+![Build](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoia25mdnZUaUVST3Z2TWlpUFhTN0F0dE5XcGRlNVV6cm1abG5PajZzTVQyazdMRWtROU13LzU0aEovVnJ4NHNOL0JIMVZGQy9wbkZZOGlWOFFRNXpSemE4PSIsIml2UGFyYW1ldGVyU3BlYyI6ImRTNXRmN2dJMkJhVWZaekUiLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=master)
+
 A scripting language which compiles to an Alteryx workflow
 
 ## Syntax Ideas
