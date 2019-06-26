@@ -15,4 +15,4 @@ Optional named arguments:
 - `SearchSubDirs`: search sub directories for matching file
 - `ImportLine`: start import at line
 - `FieldLength`: length of field (defaults to 65532)
-- `Delimeter`: delimeter for reading in CSVs (defaults to `,`)
+- `Delimiter`: delimiter for reading in CSVs (defaults to `,`)
