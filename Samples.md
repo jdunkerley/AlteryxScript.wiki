@@ -3,7 +3,7 @@
 ```
 path = "C:/temp/"
 filename = "test"
-Input(path + filename + ".csv", Delimeter: ',')
+Input(path + filename + ".csv", Delimiter: ',')
 .RecordID(FieldName: [ID Column])
 .Output(path + filename + ".json")
 ```
