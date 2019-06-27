@@ -4,12 +4,23 @@
 
 A scripting language which compiles to an Alteryx workflow
 
-## Syntax Ideas
+## Syntax Rules
 
-- Strings in either `'` or `"` - no support for escape characters but can contain newlines in the string
+- Case insensitive
+- Boolean constants of `true` and `false`
+- Strings in either `'` or `"`
+  - no support for escape characters but can contain newlines in the string
 - Whitespace ignored except for new lines which mark a possible end of statement
   - will continue statement if the surrounding lines ends with or starts with an operations, assignment or dot
 - Support the Alteryx style `[Blah One]` names for variable or column names
+- Named parameters before a `:` in functions
+
+## Operators
+
+`C++`: [Precedence and Associativity](https://github.com/MicrosoftDocs/cpp-docs/blob/master/docs/cpp/cpp-built-in-operators-precedence-and-associativity.md)
+
+
+## Syntax Playground
 
 ### Simple syntax:
 ```
